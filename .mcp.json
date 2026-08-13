@@ -1,9 +1,8 @@
 {
   "mcpServers": {
     "project-manager": {
-      "command": "npx",
-      "args": ["tsx", "src/index.ts"],
-      "cwd": "/Users/pablo/Desktop/mcp-project-manager"
+      "type": "sse",
+      "url": "https://mcp-project-manager-production-3dd4.up.railway.app/sse"
     }
   }
 }
